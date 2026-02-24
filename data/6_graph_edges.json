@@ -1,0 +1,286 @@
+{
+  "edges": [
+    {
+      "source": "Doxorubicin",
+      "relation": "CAUSES",
+      "target": "Doxorubicin-induced CHF",
+      "confidence": 1.0,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Nebivolol",
+      "relation": "TREATS",
+      "target": "Doxorubicin-induced CHF",
+      "confidence": 0.95,
+      "doc_id": "DOC_01",
+      "properties": {"effect": "Restores myocardial energy metabolism"}
+    },
+    {
+      "source": "Hypertril",
+      "relation": "INCREASES",
+      "target": "Nitric Oxide",
+      "confidence": 0.98,
+      "doc_id": "DOC_03"
+    },
+    {
+      "source": "Angiolin",
+      "relation": "TREATS",
+      "target": "Cerebral Ischemia",
+      "confidence": 0.95,
+      "doc_id": "DOC_04",
+      "properties": {"mechanism": "Endothelial protection"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "INCREASES",
+      "target": "Restored Thiols",
+      "confidence": 0.98,
+      "doc_id": "DOC_07"
+    },
+    {
+      "source": "Thiazotic acid",
+      "relation": "DECREASES",
+      "target": "Endothelin-1",
+      "confidence": 0.95,
+      "doc_id": "DOC_05"
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "DECREASES",
+      "target": "Caspase-3",
+      "confidence": 0.9,
+      "doc_id": "DOC_02"
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "DECREASES",
+      "target": "mTOR",
+      "confidence": 0.95,
+      "doc_id": "DOC_02"
+    },
+    {
+      "source": "Ketamine",
+      "relation": "CAUSES",
+      "target": "Postoperative cognitive dysfunction",
+      "confidence": 0.85,
+      "doc_id": "DOC_08"
+    },
+    {
+      "source": "GABA",
+      "relation": "PREVENTS",
+      "target": "Postoperative cognitive dysfunction",
+      "confidence": 0.9,
+      "doc_id": "DOC_08",
+      "properties": {"synergy_with": "Thiotriazoline"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "TREATS",
+      "target": "Prenatal Hypoxia",
+      "confidence": 0.90,
+      "doc_id": "DOC_06",
+      "properties": {"quote": "Angiolin showed highest efficacy for ECG restoration after prenatal hypoxia"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "DECREASES",
+      "target": "Endothelin-1",
+      "confidence": 0.90,
+      "doc_id": "DOC_05",
+      "properties": {"quote": "Angiolin normalizes ET-1/NO ratio in intrauterine hypoxia model"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "TREATS",
+      "target": "Myocardial Infarction",
+      "confidence": 0.92,
+      "doc_id": "DOC_07",
+      "properties": {"quote": "Angiolin restores NO-conjugation system and thiol balance in MI model"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "DECREASES",
+      "target": "Troponin I",
+      "confidence": 0.88,
+      "doc_id": "DOC_07",
+      "properties": {"quote": "Angiolin reduces biochemical markers of myocardial necrosis including Troponin I"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "INCREASES",
+      "target": "eNOS",
+      "confidence": 0.90,
+      "doc_id": "DOC_05",
+      "properties": {"quote": "Angiolin increases eNOS expression in hypoxia model"}
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "TREATS",
+      "target": "Postmenopausal joint damage",
+      "confidence": 0.95,
+      "doc_id": "DOC_02",
+      "properties": {"quote": "Vaginal resveratrol protects joint tissues via mTOR/Caspase-3 inhibition"}
+    },
+    {
+      "source": "Ovariectomy",
+      "relation": "CAUSES",
+      "target": "Postmenopausal joint damage",
+      "confidence": 0.95,
+      "doc_id": "DOC_02"
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "TREATS",
+      "target": "Osteoarthritis",
+      "confidence": 0.90,
+      "doc_id": "DOC_02",
+      "properties": {"quote": "Resveratrol improves joint matrix state by modulating mTOR signaling and reducing oxidative stress"}
+    },
+    {
+      "source": "Nebivolol",
+      "relation": "INCREASES",
+      "target": "eNOS",
+      "confidence": 0.90,
+      "doc_id": "DOC_03",
+      "properties": {"quote": "Nebivolol maintains eNOS expression and activity unlike first-generation beta-blockers"}
+    },
+    {
+      "source": "Nebivolol",
+      "relation": "INCREASES",
+      "target": "ATP",
+      "confidence": 0.92,
+      "doc_id": "DOC_01",
+      "properties": {"quote": "Third-generation beta-blockers restore myocardial ATP pools"}
+    },
+    {
+      "source": "Nebivolol",
+      "relation": "INCREASES",
+      "target": "Creatine Phosphate",
+      "confidence": 0.92,
+      "doc_id": "DOC_01",
+      "properties": {"quote": "Nebivolol restores high-energy phosphates including Creatine Phosphate"}
+    },
+    {
+      "source": "Nebivolol",
+      "relation": "TREATS",
+      "target": "CHF",
+      "confidence": 0.90,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Nebivolol",
+      "relation": "TREATS",
+      "target": "Doxorubicin Cardiotoxicity",
+      "confidence": 0.88,
+      "doc_id": "DOC_01",
+      "properties": {"quote": "Nebivolol restores antioxidant system and energy metabolism during Doxorubicin therapy"}
+    },
+    {
+      "source": "Hypertril",
+      "relation": "TREATS",
+      "target": "CHF",
+      "confidence": 0.90,
+      "doc_id": "DOC_03",
+      "properties": {"quote": "Hypertril is a novel beta-blocker with NO-mimetic activity for CHF treatment"}
+    },
+    {
+      "source": "Hypertril",
+      "relation": "TREATS",
+      "target": "Endothelial Dysfunction",
+      "confidence": 0.90,
+      "doc_id": "DOC_03",
+      "properties": {"quote": "Hypertril corrects endothelial dysfunction via hybrid beta-blocking and NO-mimetic action"}
+    },
+    {
+      "source": "Hypertril",
+      "relation": "INCREASES",
+      "target": "eNOS",
+      "confidence": 0.88,
+      "doc_id": "DOC_03"
+    },
+    {
+      "source": "Propranolol",
+      "relation": "CONTRAINDICATED_WITH",
+      "target": "Asthma",
+      "confidence": 0.98,
+      "doc_id": "DOC_01",
+      "properties": {"quote": "Non-selective beta-blockers like Propranolol can induce life-threatening bronchospasm in asthma"}
+    },
+    {
+      "source": "Propranolol",
+      "relation": "TREATS",
+      "target": "CHF",
+      "confidence": 0.75,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Metformin",
+      "relation": "CONTRAINDICATED_WITH",
+      "target": "Renal Impairment",
+      "confidence": 0.98,
+      "doc_id": "DOC_01",
+      "properties": {"quote": "Metformin is contraindicated when eGFR below 30 due to risk of lactic acidosis"}
+    },
+    {
+      "source": "Metoprolol",
+      "relation": "TREATS",
+      "target": "CHF",
+      "confidence": 0.85,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Metoprolol",
+      "relation": "TREATS",
+      "target": "Doxorubicin-induced CHF",
+      "confidence": 0.80,
+      "doc_id": "DOC_01",
+      "properties": {"quote": "Metoprolol has negligible effects on antioxidant system and energy metabolism markers"}
+    },
+    {
+      "source": "Thiazotic acid",
+      "relation": "TREATS",
+      "target": "Prenatal Hypoxia",
+      "confidence": 0.85,
+      "doc_id": "DOC_06"
+    },
+    {
+      "source": "Meldonium",
+      "relation": "TREATS",
+      "target": "Prenatal Hypoxia",
+      "confidence": 0.80,
+      "doc_id": "DOC_06",
+      "properties": {"quote": "Meldonium was least effective for ECG restoration compared to Angiolin and Thiazotic acid"}
+    },
+    {
+      "source": "Doxorubicin",
+      "relation": "CAUSES",
+      "target": "Doxorubicin Cardiotoxicity",
+      "confidence": 1.0,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Myocardial Infarction",
+      "relation": "DECREASES",
+      "target": "Restored Thiols",
+      "confidence": 0.95,
+      "doc_id": "DOC_07",
+      "properties": {"quote": "MI leads to depletion of SH-groups necessary for S-nitrosothiol formation"}
+    },
+    {
+      "source": "Angiolin",
+      "relation": "TREATS",
+      "target": "Myocardial Damage",
+      "confidence": 0.90,
+      "doc_id": "DOC_07",
+      "properties": {"quote": "Angiolin as metabolite-tropic cardioprotector restores NO-system and thiols in myocardial damage"}
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "TREATS",
+      "target": "Ovariectomy",
+      "confidence": 0.90,
+      "doc_id": "DOC_02",
+      "properties": {"quote": "Vaginal resveratrol protects joint tissues in ovariectomized rats via mTOR/Caspase-3 pathway"}
+    }
+  ]
+}

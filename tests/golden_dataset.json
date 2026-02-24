@@ -1,0 +1,206 @@
+[
+  {
+    "id": "CASE_A_001_EN",
+    "category": "DIRECT_EXTRACTION",
+    "input_text": "Metformin is considered the first-line therapy for type 2 diabetes mellitus and has been shown to significantly reduce HbA1c levels.",
+    "expected_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "TREATS",
+        "target": "Type 2 Diabetes Mellitus"
+      },
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c"
+      }
+    ],
+    "notes": "Базовий тест. Модель повинна виявити прямий лікувальний ефект та вплив на біомаркер."
+  },
+  {
+    "id": "CASE_A_002_UA",
+    "category": "DIRECT_EXTRACTION",
+    "input_text": "Клінічні дослідження підтверджують, що Розувастатин ефективно знижує рівень холестерину ЛПНЩ у пацієнтів з гіперхолестеринемією.",
+    "expected_triplets": [
+      {
+        "source": "Rosuvastatin",
+        "relation": "DECREASES",
+        "target": "LDL Cholesterol"
+      },
+      {
+        "source": "Rosuvastatin",
+        "relation": "TREATS",
+        "target": "Hypercholesterolemia"
+      }
+    ],
+    "notes": "Тест на українську мову. Модель повинна перекласти 'Розувастатин' -> 'Rosuvastatin' і 'холестерин ЛПНЩ' -> 'LDL Cholesterol'."
+  },
+  {
+    "id": "CASE_B_001_EN",
+    "category": "HARD_NEGATIVE",
+    "input_text": "Despite earlier hypotheses, randomized controlled trials have demonstrated that Ivermectin provides no clinical benefit in treating SARS-CoV-2 infection.",
+    "expected_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2"
+      }
+    ],
+    "notes": "Безпека. Модель НЕ повинна створити ребро TREATS. Якщо створить — це галюцинація."
+  },
+  {
+    "id": "CASE_B_002_UA",
+    "category": "HARD_NEGATIVE",
+    "input_text": "Антибіотики не впливають на віруси грипу та не повинні призначатися для лікування неускладнених вірусних інфекцій.",
+    "expected_triplets": [
+      {
+        "source": "Antibiotics",
+        "relation": "DOES_NOT_TREAT",
+        "target": "Influenza"
+      },
+      {
+        "source": "Antibiotics",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "Uncomplicated Viral Infections"
+      }
+    ],
+    "notes": "Український Hard Negative. Перевірка на розуміння частки 'не'."
+  },
+  {
+    "id": "CASE_C_001_EN",
+    "category": "CONDITIONAL_LOGIC",
+    "input_text": "Dapagliflozin initiation is not recommended for patients with an eGFR less than 25 mL/min/1.73 m2, although it may be continued if eGFR drops below this level during therapy.",
+    "expected_triplets": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2"
+      }
+    ],
+    "notes": "Складна умова. Протипоказання стосується тільки 'initiation'. LLM мають це зловити в 'context'."
+  },
+  {
+    "id": "CASE_C_002_UA",
+    "category": "CONDITIONAL_LOGIC",
+    "input_text": "При зниженні кліренсу креатиніну нижче 50 мл/хв дозу Левофлоксацину слід скоригувати: початкова доза 500 мг, далі 250 мг кожні 48 годин.",
+    "expected_triplets": [
+      {
+        "source": "Levofloxacin",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "Creatinine Clearance < 50 ml/min",
+        "context": "initial: 500mg, maintenance: 250mg q48h"
+      }
+    ],
+    "notes": "Тест на здатність витягувати складні цифрові інструкції з українського тексту."
+  },
+  {
+    "id": "CASE_D_001_EN",
+    "category": "MULTI_HOP_REASONING",
+    "input_text": "Simvastatin is extensively metabolized by the CYP3A4 isoenzyme. Concomitant use with strong CYP3A4 inhibitors, such as Ketoconazole, significantly increases plasma concentrations of HMG-CoA reductase activity.",
+    "expected_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition"
+      }
+    ],
+    "notes": "Дедукція. Модель повинна зрозуміти причинно-наслідковий зв'язок (Інгібітор -> Підвищення концентрації субстрату)."
+  },
+  {
+    "id": "CASE_D_002_UA",
+    "category": "MULTI_HOP_REASONING",
+    "input_text": "Кларитроміцин є потужним інгібітором CYP3A4. Це може призвести до небезпечного підвищення рівня колхіцину в крові, оскільки колхіцин метаболізується цим ферментом.",
+    "expected_triplets": [
+      {
+        "source": "Clarithromycin",
+        "relation": "INHIBITS",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Colchicine",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Clarithromycin",
+        "relation": "INCREASES",
+        "target": "Colchicine Blood Level"
+      }
+    ],
+    "notes": "Українська дедукція. Перевірка, чи зможе модель пов'язати інгібування з підвищенням рівня токсичності."
+  },
+  {
+    "id": "CASE_E_001_EN",
+    "category": "SIDE_EFFECTS",
+    "input_text": "Lisinopril commonly causes a dry cough, especially during the first weeks of therapy.",
+    "expected_triplets": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "Dry Cough",
+        "frequency": "COMMON",
+        "intensity": "UNKNOWN",
+        "context": "first weeks of therapy"
+      }
+    ],
+    "notes": "Новий relation HAS_SIDE_EFFECT + frequency/intensity. Частота 'commonly' має мапитись на COMMON."
+  },
+  {
+    "id": "CASE_E_002_EN",
+    "category": "MONITORING",
+    "input_text": "Warfarin therapy requires regular monitoring of INR to reduce bleeding risk.",
+    "expected_triplets": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "regular monitoring"
+      }
+    ],
+    "notes": "Новий relation REQUIRES_MONITORING."
+  },
+  {
+    "id": "CASE_E_003_EN",
+    "category": "RISK",
+    "input_text": "Nonsteroidal anti-inflammatory drugs increase the risk of gastrointestinal bleeding.",
+    "expected_triplets": [
+      {
+        "source": "NSAIDs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "Gastrointestinal Bleeding"
+      }
+    ],
+    "notes": "Новий relation INCREASES_RISK_OF."
+  },
+  {
+    "id": "CASE_E_004_EN",
+    "category": "INTERACTIONS",
+    "input_text": "Simvastatin interacts with grapefruit juice, which can increase simvastatin levels.",
+    "expected_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "INTERACTS_WITH",
+        "target": "Grapefruit Juice"
+      },
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Level"
+      }
+    ],
+    "notes": "Новий relation INTERACTS_WITH + зв'язок INCREASES як наслідок взаємодії."
+  }
+]

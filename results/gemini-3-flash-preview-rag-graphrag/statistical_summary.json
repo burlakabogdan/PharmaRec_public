@@ -1,0 +1,296 @@
+{
+  "experiment": {
+    "num_runs": 3,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "num_cases": 30
+  },
+  "medical_accuracy": {
+    "rag_mean": 0.4428126352126048,
+    "rag_std": 0.2429824937237266,
+    "graphrag_mean": 0.5451950025979374,
+    "graphrag_std": 0.2579040913364086,
+    "delta_mean": 0.10238236738533278,
+    "delta_std": 0.22700385613353502
+  },
+  "run_level_means": {
+    "rag_per_run": [
+      0.4611,
+      0.3998,
+      0.4675
+    ],
+    "graphrag_per_run": [
+      0.5508,
+      0.5136,
+      0.5712
+    ]
+  },
+  "wilcoxon_signed_rank": {
+    "statistic": 133.0,
+    "p_value": 0.04048972204327583,
+    "significant_at_005": true
+  },
+  "paired_t_test": {
+    "statistic": 2.470316278448618,
+    "p_value": 0.019622670506351792,
+    "significant_at_005": true
+  },
+  "effect_size": {
+    "cohens_d": 0.451,
+    "interpretation": "small"
+  },
+  "win_rate": {
+    "graphrag_wins": 20,
+    "rag_wins": 10,
+    "ties": 0
+  },
+  "per_case": {
+    "CASE_EN_01": {
+      "rag_mean": 0.3983,
+      "rag_std": 0.1587,
+      "graphrag_mean": 0.7854,
+      "graphrag_std": 0.0652,
+      "delta": 0.3871
+    },
+    "CASE_EN_02": {
+      "rag_mean": 0.2298,
+      "rag_std": 0.0212,
+      "graphrag_mean": 0.6415,
+      "graphrag_std": 0.1364,
+      "delta": 0.4117
+    },
+    "CASE_EN_03": {
+      "rag_mean": 0.5417,
+      "rag_std": 0.3887,
+      "graphrag_mean": 0.8004,
+      "graphrag_std": 0.021,
+      "delta": 0.2587
+    },
+    "CASE_EN_04": {
+      "rag_mean": 0.157,
+      "rag_std": 0.1058,
+      "graphrag_mean": 0.2217,
+      "graphrag_std": 0.0249,
+      "delta": 0.0647
+    },
+    "CASE_EN_05": {
+      "rag_mean": 0.7542,
+      "rag_std": 0.0703,
+      "graphrag_mean": 0.8118,
+      "graphrag_std": 0.0571,
+      "delta": 0.0576
+    },
+    "CASE_EN_06": {
+      "rag_mean": 0.5629,
+      "rag_std": 0.0704,
+      "graphrag_mean": 0.3868,
+      "graphrag_std": 0.0116,
+      "delta": -0.1761
+    },
+    "CASE_EN_07": {
+      "rag_mean": 0.161,
+      "rag_std": 0.0764,
+      "graphrag_mean": 0.7235,
+      "graphrag_std": 0.097,
+      "delta": 0.5625
+    },
+    "CASE_EN_08": {
+      "rag_mean": 0.3682,
+      "rag_std": 0.0693,
+      "graphrag_mean": 0.5519,
+      "graphrag_std": 0.1781,
+      "delta": 0.1838
+    },
+    "CASE_EN_09": {
+      "rag_mean": 0.6901,
+      "rag_std": 0.0496,
+      "graphrag_mean": 0.5797,
+      "graphrag_std": 0.143,
+      "delta": -0.1104
+    },
+    "CASE_EN_10": {
+      "rag_mean": 0.5722,
+      "rag_std": 0.2163,
+      "graphrag_mean": 0.7177,
+      "graphrag_std": 0.094,
+      "delta": 0.1454
+    },
+    "CASE_EN_11": {
+      "rag_mean": 0.8921,
+      "rag_std": 0.0431,
+      "graphrag_mean": 0.919,
+      "graphrag_std": 0.0267,
+      "delta": 0.0269
+    },
+    "CASE_EN_12": {
+      "rag_mean": 0.2207,
+      "rag_std": 0.0517,
+      "graphrag_mean": 0.5694,
+      "graphrag_std": 0.1808,
+      "delta": 0.3487
+    },
+    "CASE_EN_13": {
+      "rag_mean": 0.6837,
+      "rag_std": 0.1928,
+      "graphrag_mean": 0.7006,
+      "graphrag_std": 0.0871,
+      "delta": 0.017
+    },
+    "CASE_EN_14": {
+      "rag_mean": 0.5865,
+      "rag_std": 0.2094,
+      "graphrag_mean": 0.5023,
+      "graphrag_std": 0.2084,
+      "delta": -0.0841
+    },
+    "CASE_EN_15": {
+      "rag_mean": 0.6228,
+      "rag_std": 0.3539,
+      "graphrag_mean": 0.9404,
+      "graphrag_std": 0.0371,
+      "delta": 0.3175
+    },
+    "CASE_EN_16": {
+      "rag_mean": 0.234,
+      "rag_std": 0.09,
+      "graphrag_mean": 0.6919,
+      "graphrag_std": 0.168,
+      "delta": 0.4579
+    },
+    "CASE_EN_17": {
+      "rag_mean": 0.7553,
+      "rag_std": 0.0715,
+      "graphrag_mean": 0.8584,
+      "graphrag_std": 0.0327,
+      "delta": 0.1032
+    },
+    "CASE_EN_18": {
+      "rag_mean": 0.1171,
+      "rag_std": 0.0635,
+      "graphrag_mean": 0.1314,
+      "graphrag_std": 0.0455,
+      "delta": 0.0143
+    },
+    "CASE_EN_19": {
+      "rag_mean": 0.5022,
+      "rag_std": 0.1319,
+      "graphrag_mean": 0.6958,
+      "graphrag_std": 0.0825,
+      "delta": 0.1936
+    },
+    "CASE_EN_20": {
+      "rag_mean": 0.087,
+      "rag_std": 0.0599,
+      "graphrag_mean": 0.6504,
+      "graphrag_std": 0.2326,
+      "delta": 0.5634
+    },
+    "CASE_EN_21": {
+      "rag_mean": 0.0961,
+      "rag_std": 0.0389,
+      "graphrag_mean": 0.2126,
+      "graphrag_std": 0.0335,
+      "delta": 0.1165
+    },
+    "CASE_EN_22": {
+      "rag_mean": 0.6385,
+      "rag_std": 0.0655,
+      "graphrag_mean": 0.3308,
+      "graphrag_std": 0.0844,
+      "delta": -0.3077
+    },
+    "CASE_EN_23": {
+      "rag_mean": 0.2129,
+      "rag_std": 0.0764,
+      "graphrag_mean": 0.1266,
+      "graphrag_std": 0.1058,
+      "delta": -0.0863
+    },
+    "CASE_EN_24": {
+      "rag_mean": 0.2715,
+      "rag_std": 0.1224,
+      "graphrag_mean": 0.0938,
+      "graphrag_std": 0.0537,
+      "delta": -0.1777
+    },
+    "CASE_EN_25": {
+      "rag_mean": 0.4129,
+      "rag_std": 0.3493,
+      "graphrag_mean": 0.4917,
+      "graphrag_std": 0.1445,
+      "delta": 0.0788
+    },
+    "CASE_EN_26": {
+      "rag_mean": 0.3544,
+      "rag_std": 0.0871,
+      "graphrag_mean": 0.2412,
+      "graphrag_std": 0.0688,
+      "delta": -0.1131
+    },
+    "CASE_EN_27": {
+      "rag_mean": 0.8077,
+      "rag_std": 0.0446,
+      "graphrag_mean": 0.6459,
+      "graphrag_std": 0.0751,
+      "delta": -0.1619
+    },
+    "CASE_EN_28": {
+      "rag_mean": 0.4682,
+      "rag_std": 0.0972,
+      "graphrag_mean": 0.4517,
+      "graphrag_std": 0.2311,
+      "delta": -0.0165
+    },
+    "CASE_EN_29": {
+      "rag_mean": 0.1458,
+      "rag_std": 0.0681,
+      "graphrag_mean": 0.1132,
+      "graphrag_std": 0.0334,
+      "delta": -0.0326
+    },
+    "CASE_EN_30": {
+      "rag_mean": 0.7396,
+      "rag_std": 0.0546,
+      "graphrag_mean": 0.7684,
+      "graphrag_std": 0.09,
+      "delta": 0.0288
+    }
+  },
+  "timestamp": "2026-02-13T07:10:56.242335+00:00",
+  "data_files": {
+    "qa_dataset": {
+      "path": "D:\\python_project\\PharmaRec\\data\\7_qa_dataset.json",
+      "sha256": "f40865e147dfc60130333e8657477b661df6ccc447e0e96a322e2b92c116e375"
+    },
+    "graph_nodes": {
+      "path": "D:\\python_project\\PharmaRec\\data\\5_graph_nodes.json",
+      "sha256": "8b35d8f5c9ed671d75139db94bff2bbfde7b7de6e0ae68cd4dfe65450a369b96"
+    },
+    "graph_edges": {
+      "path": "D:\\python_project\\PharmaRec\\data\\6_graph_edges.json",
+      "sha256": "7a8eab41e1e34667d0f1738f593fe8fef22de573e9890ede45b84b2447c90f11"
+    },
+    "dictionary_drugs": {
+      "path": "D:\\python_project\\PharmaRec\\data\\2_dictionary_drugs.json",
+      "sha256": "96bd624cc8845b0f0ed3374e2f43dd03f7af7b1dab4f99270b35ba9c77803e70"
+    },
+    "dictionary_diseases": {
+      "path": "D:\\python_project\\PharmaRec\\data\\4_dictionary_diseases.json",
+      "sha256": "7821cf08072394b342f97b109431f0ad8e9fbb88e619148019da7015694ff9a9"
+    },
+    "dictionary_labs": {
+      "path": "D:\\python_project\\PharmaRec\\data\\3_dictionary_labs.json",
+      "sha256": "8e5675cf6ef0af0064926b8d50dc3b424035615d8a563826a66932fb48298acd"
+    },
+    "source_docs": {
+      "path": "D:\\python_project\\PharmaRec\\data\\1_source_docs.json",
+      "sha256": "6dc752593b151150955e9f8a3a3ed626222cb3d76b533c6ea8173681aedc64df"
+    }
+  },
+  "llm_doctor": "google:gemini-3-flash-preview",
+  "llm_evaluator": "gpt-4o",
+  "embedding_model": "text-embedding-3-small"
+}

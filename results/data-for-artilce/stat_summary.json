@@ -1,0 +1,48 @@
+{
+  "strict_graph_f1_mixed": {
+    "analysis": "PRIMARY",
+    "model": "metric ~ method + (1|case_id) + vc(provider)",
+    "coef": 0.15587301587301594,
+    "se": 0.05520747189110972,
+    "ci_95": [
+      0.047666370966440885,
+      0.264079660779591
+    ],
+    "p_two_sided": 0.004751660303343471,
+    "p_one_sided": 0.0023758301516717353,
+    "mle_boundary": true,
+    "permutation_case_level_p": 0.1638836116388361
+  },
+  "strict_graph_precision_mixed": {
+    "analysis": "PRIMARY",
+    "model": "metric ~ method + (1|case_id) + vc(provider)",
+    "coef": 0.1554761904761905,
+    "se": 0.05612148754550771,
+    "ci_95": [
+      0.04547807488699537,
+      0.2654743060653856
+    ],
+    "p_two_sided": 0.0055996001331019285,
+    "p_one_sided": 0.0027998000665509643,
+    "mle_boundary": false,
+    "permutation_case_level_p": 0.1797820217978202
+  },
+  "strict_graph_recall_mixed": {
+    "analysis": "PRIMARY",
+    "model": "metric ~ method + (1|case_id) + vc(provider)",
+    "coef": 0.17222222222222225,
+    "se": 0.05460002731010249,
+    "ci_95": [
+      0.06520616869442138,
+      0.27923827575002313
+    ],
+    "p_two_sided": 0.0016091030841126055,
+    "p_one_sided": 0.0008045515420563028,
+    "mle_boundary": true,
+    "permutation_case_level_p": 0.11208879112088792
+  },
+  "per_category_f1_note": {
+    "label": "EXPLORATORY",
+    "reason": "pseudo-replication risk: provider×case pairs within category are not independent (crossed design)"
+  }
+}

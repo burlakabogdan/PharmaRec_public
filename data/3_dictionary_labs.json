@@ -1,0 +1,100 @@
+[
+  {
+    "code": "BIO_K",
+    "name": "Potassium, Serum",
+    "synonyms": ["K+", "Калій", "Potassium", "Рівень калію"],
+    "unit": "mmol/L",
+    "critical_high": 6.0,
+    "ranges": [
+      {
+        "category": "ADULT",
+        "sex": "BOTH",
+        "min": 3.5,
+        "max": 5.2
+      }
+    ]
+  },
+  {
+    "code": "BIO_eGFR",
+    "name": "eGFR",
+    "synonyms": ["ШКФ", "GFR", "Glomerular Filtration Rate"],
+    "unit": "mL/min/1.73m2",
+    "critical_low": 30.0,
+    "ranges": [
+      {
+        "category": "ADULT",
+        "sex": "BOTH",
+        "min": 90.0,
+        "max": 120.0
+      }
+    ]
+  },
+  {
+    "code": "BIO_NO",
+    "name": "Total Nitric Oxide (Nitrates/Nitrites)",
+    "synonyms": ["Оксид азоту", "NO", "Нітрати/Нітрити", "Total Nitrite"],
+    "unit": "μmol/L",
+    "critical_low": 15.0
+  },
+  {
+    "code": "BIO_ET1",
+    "name": "Endothelin-1",
+    "synonyms": ["Ендотелін-1", "ET-1"],
+    "unit": "pg/mL",
+    "critical_high": 5.0
+  },
+  {
+    "code": "BIO_ATP",
+    "name": "Adenosine Triphosphate",
+    "synonyms": ["АТФ", "Аденозинтрифосфат", "ATP"],
+    "unit": "μmol/g",
+    "min_normal": 2.5
+  },
+  {
+    "code": "BIO_CP",
+    "name": "Creatine Phosphate",
+    "synonyms": ["Креатинфосфат", "КФ", "Phosphocreatine"],
+    "unit": "μmol/g",
+    "min_normal": 3.0
+  },
+  {
+    "code": "BIO_LAC",
+    "name": "Lactate",
+    "synonyms": ["Лактат", "Молочна кислота"],
+    "unit": "mmol/L",
+    "critical_high": 2.2
+  },
+  {
+    "code": "BIO_THIOL",
+    "name": "Restored Thiols",
+    "synonyms": ["Відновлені тіоли", "SH-groups", "Тіолові групи"],
+    "unit": "mmol/L",
+    "min_normal": 0.2
+  },
+  {
+    "code": "BIO_ENOS",
+    "name": "Endothelial Nitric Oxide Synthase",
+    "synonyms": ["eNOS", "Ендотеліальна NO-синтаза"],
+    "unit": "pmol/min/mg protein"
+  },
+  {
+    "code": "BIO_CASP3",
+    "name": "Caspase-3",
+    "synonyms": ["Каспаза-3", "Casp-3", "Маркер апоптозу"],
+    "unit": "ng/mL",
+    "critical_high": 2.0
+  },
+  {
+    "code": "BIO_MTOR",
+    "name": "mTOR",
+    "synonyms": ["mTOR", "Mammalian target of rapamycin"],
+    "unit": "ng/mg protein"
+  },
+  {
+    "code": "BIO_TROP_I",
+    "name": "Troponin I",
+    "synonyms": ["Тропонін I", "cTnI"],
+    "unit": "ng/mL",
+    "critical_high": 0.5
+  }
+]

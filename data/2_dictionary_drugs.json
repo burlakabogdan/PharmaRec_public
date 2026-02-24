@@ -1,0 +1,62 @@
+[
+  {
+    "canonical_name": "Hypertril",
+    "synonyms": ["Гіпертрил", "Hypertril", "1-(β-phenylethyl)-4-amino-1,2,4-triazolium bromide"]
+  },
+  {
+    "canonical_name": "Angiolin",
+    "synonyms": ["Ангіолін", "Angiolin", "L-lysine 3-methyl-1,2,4-triazolyl-5-thioacetate"]
+  },
+  {
+    "canonical_name": "Thiazotic acid",
+    "synonyms": ["Тіазотна кислота", "Тіотриазолін", "Thiotriazoline", "Thiazotic acid"]
+  },
+  {
+    "canonical_name": "Resveratrol",
+    "synonyms": ["Ресвератрол", "Resveratrol"]
+  },
+  {
+    "canonical_name": "Nebivolol",
+    "synonyms": ["Небіволол", "Nebivolol"]
+  },
+  {
+    "canonical_name": "Carvedilol",
+    "synonyms": ["Карведилол", "Carvedilol"]
+  },
+  {
+    "canonical_name": "Metoprolol",
+    "synonyms": ["Метопролол", "Metoprolol succinate"]
+  },
+  {
+    "canonical_name": "Bisoprolol",
+    "synonyms": ["Бісопролол", "Bisoprolol"]
+  },
+  {
+    "canonical_name": "Gamma-aminobutyric acid",
+    "synonyms": ["Гамма-аміномасляна кислота", "ГАМК", "GABA"]
+  },
+  {
+    "canonical_name": "Meldonium",
+    "synonyms": ["Мелдоній", "Мілдронат", "Mildronate", "Meldonium"]
+  },
+  {
+    "canonical_name": "L-arginine",
+    "synonyms": ["L-аргінін", "L-arginine"]
+  },
+  {
+    "canonical_name": "Doxorubicin",
+    "synonyms": ["Доксорубіцин", "Doxorubicin"]
+  },
+  {
+    "canonical_name": "Ketamine",
+    "synonyms": ["Кетамін", "Ketamine"]
+  },
+  {
+    "canonical_name": "Propranolol",
+    "synonyms": ["Пропранолол", "Propranolol", "Inderal"]
+  },
+  {
+    "canonical_name": "Metformin",
+    "synonyms": ["Метформін", "Metformin", "Glucophage"]
+  }
+]

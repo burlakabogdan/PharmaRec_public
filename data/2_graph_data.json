@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {"name": "Doxorubicin", "type": "Drug"},
+    {"name": "Chronic Heart Failure", "type": "Condition"},
+    {"name": "Metoprolol", "type": "Drug"},
+    {"name": "Hypertril", "type": "Drug"},
+    {"name": "Nitric Oxide (NO)", "type": "Biomarker"},
+    {"name": "Resveratrol", "type": "Drug"},
+    {"name": "mTOR", "type": "Target"},
+    {"name": "Caspase-3", "type": "Target"},
+    {"name": "Angiolin", "type": "Drug"},
+    {"name": "Endothelial Dysfunction", "type": "Condition"},
+    {"name": "eNOS", "type": "Biomarker"},
+    {"name": "Endothelin-1", "type": "Biomarker"},
+    {"name": "Thiazotic acid", "type": "Drug"},
+    {"name": "Ketamine", "type": "Substance"},
+    {"name": "Postoperative Cognitive Dysfunction", "type": "Condition"},
+    {"name": "GABA", "type": "Drug"},
+    {"name": "Intrauterine Hypoxia", "type": "Condition"}
+  ],
+  "edges": [
+    {
+      "source": "Doxorubicin",
+      "relation": "CAUSES",
+      "target": "Chronic Heart Failure",
+      "confidence": 1.0,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Metoprolol",
+      "relation": "TREATS",
+      "target": "Chronic Heart Failure",
+      "confidence": 0.95,
+      "doc_id": "DOC_01"
+    },
+    {
+      "source": "Hypertril",
+      "relation": "INCREASES",
+      "target": "Nitric Oxide (NO)",
+      "confidence": 1.0,
+      "doc_id": "DOC_03"
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "DECREASES",
+      "target": "mTOR",
+      "confidence": 0.98,
+      "doc_id": "DOC_02"
+    },
+    {
+      "source": "Resveratrol",
+      "relation": "DECREASES",
+      "target": "Caspase-3",
+      "confidence": 0.98,
+      "doc_id": "DOC_02"
+    },
+    {
+      "source": "Angiolin",
+      "relation": "TREATS",
+      "target": "Endothelial Dysfunction",
+      "confidence": 1.0,
+      "doc_id": "DOC_04"
+    },
+    {
+      "source": "Angiolin",
+      "relation": "INCREASES",
+      "target": "eNOS",
+      "confidence": 0.95,
+      "doc_id": "DOC_05"
+    },
+    {
+      "source": "Thiazotic acid",
+      "relation": "DECREASES",
+      "target": "Endothelin-1",
+      "confidence": 0.95,
+      "doc_id": "DOC_05"
+    },
+    {
+      "source": "Ketamine",
+      "relation": "CAUSES",
+      "target": "Postoperative Cognitive Dysfunction",
+      "confidence": 1.0,
+      "doc_id": "DOC_08"
+    },
+    {
+      "source": "GABA",
+      "relation": "INTERACTS_WITH",
+      "target": "Thiazotic acid",
+      "confidence": 1.0,
+      "doc_id": "DOC_08",
+      "properties": {"effect": "Synergistic Neuroprotection"}
+    },
+    {
+      "source": "Intrauterine Hypoxia",
+      "relation": "INCREASES",
+      "target": "Endothelin-1",
+      "confidence": 1.0,
+      "doc_id": "DOC_05"
+    }
+  ]
+}

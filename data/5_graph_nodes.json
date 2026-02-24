@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {"name": "Nebivolol", "type": "Drug"},
+    {"name": "Hypertril", "type": "Drug"},
+    {"name": "Carvedilol", "type": "Drug"},
+    {"name": "Bisoprolol", "type": "Drug"},
+    {"name": "Metoprolol", "type": "Drug"},
+    {"name": "Angiolin", "type": "Drug"},
+    {"name": "Thiazotic acid", "type": "Drug"},
+    {"name": "GABA", "type": "Drug"},
+    {"name": "Resveratrol", "type": "Drug"},
+    {"name": "Doxorubicin", "type": "Drug"},
+    {"name": "Ketamine", "type": "Substance"},
+    
+    {"name": "Nitric Oxide", "type": "Biomarker"},
+    {"name": "Endothelin-1", "type": "Biomarker"},
+    {"name": "ATP", "type": "Biomarker"},
+    {"name": "Restored Thiols", "type": "Biomarker"},
+    {"name": "VEGF", "type": "Biomarker"},
+    {"name": "Troponin I", "type": "Biomarker"},
+    {"name": "eNOS", "type": "Biomarker"},
+    {"name": "Creatine Phosphate", "type": "Biomarker"},
+    {"name": "Lactate", "type": "Biomarker"},
+    {"name": "mTOR", "type": "Target"},
+    {"name": "Caspase-3", "type": "Target"},
+    
+    {"name": "Doxorubicin-induced CHF", "type": "Condition"},
+    {"name": "Cerebral Ischemia", "type": "Condition"},
+    {"name": "Prenatal Hypoxia", "type": "Condition"},
+    {"name": "Postoperative cognitive dysfunction", "type": "Condition"},
+    {"name": "Myocardial Infarction", "type": "Condition"},
+    {"name": "Endothelial Dysfunction", "type": "Condition"},
+    {"name": "Postmenopausal joint damage", "type": "Condition"},
+    {"name": "Osteoarthritis", "type": "Condition"},
+    {"name": "Asthma", "type": "Condition"},
+    {"name": "Renal Impairment", "type": "Condition"},
+    {"name": "CHF", "type": "Condition"},
+    {"name": "Doxorubicin Cardiotoxicity", "type": "Condition"},
+    {"name": "Myocardial Damage", "type": "Condition"},
+    {"name": "Ovariectomy", "type": "Condition"},
+    
+    {"name": "Propranolol", "type": "Drug"},
+    {"name": "Metformin", "type": "Drug"},
+    {"name": "Meldonium", "type": "Drug"}
+  ]
+}

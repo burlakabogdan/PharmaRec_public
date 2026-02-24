@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Doxorubicin-induced CHF",
+    "icd10": "I42.0"
+  },
+  {
+    "name": "Cerebral Ischemia",
+    "icd10": "I63.9"
+  },
+  {
+    "name": "Prenatal Hypoxia",
+    "icd10": "P21.9"
+  },
+  {
+    "name": "Postoperative cognitive dysfunction",
+    "icd10": "F06.7"
+  },
+  {
+    "name": "Myocardial Infarction",
+    "icd10": "I21.9"
+  },
+  {
+    "name": "Endothelial Dysfunction",
+    "icd10": "I73.9"
+  },
+  {
+    "name": "Postmenopausal joint damage",
+    "icd10": "M19.9"
+  },
+  {
+    "name": "Asthma",
+    "icd10": "J45.9"
+  },
+  {
+    "name": "Renal Impairment",
+    "icd10": "N19"
+  },
+  {
+    "name": "CHF",
+    "icd10": "I50.9"
+  },
+  {
+    "name": "Doxorubicin Cardiotoxicity",
+    "icd10": "I42.7"
+  },
+  {
+    "name": "Myocardial Damage",
+    "icd10": "I51.5"
+  },
+  {
+    "name": "Osteoarthritis",
+    "icd10": "M19.9"
+  },
+  {
+    "name": "Ovariectomy",
+    "icd10": "N95.1"
+  }
+]

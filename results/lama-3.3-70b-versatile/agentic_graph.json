@@ -1,0 +1,2942 @@
+[
+  {
+    "case_id": "CASE_A_001_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003428,
+    "input_tokens": 5626,
+    "output_tokens": 137,
+    "total_tokens": 5763,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3016,
+        "output_tokens": 78,
+        "total_tokens": 3094,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2610,
+        "output_tokens": 59,
+        "total_tokens": 2669,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "INDICATED_FOR",
+        "target": "Type 2 diabetes mellitus"
+      },
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "significantly reduce HbA1c levels"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "significantly reduce HbA1c levels",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form and faithfully represents the information in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 1.0,
+    "raw_graph_recall": 0.5,
+    "raw_graph_f1": 0.6666666666666666,
+    "final_graph_precision": 1.0,
+    "final_graph_recall": 0.5,
+    "final_graph_f1": 0.6666666666666666,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 0.5,
+    "raw_relaxed_1_1_graph_f1": 0.6666666666666666,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 0.5,
+    "final_relaxed_1_1_graph_f1": 0.6666666666666666,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 0.5,
+    "relaxed_1_1_graph_f1": 0.6666666666666666,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 1,
+    "raw_fp": 0,
+    "raw_fn": 1,
+    "final_tp": 1,
+    "final_fp": 0,
+    "final_fn": 1,
+    "raw_relaxed_tp": 1,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 1,
+    "final_relaxed_tp": 1,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 1,
+    "raw_tp_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fp_triplets": [],
+    "raw_fn_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "INDICATED_FOR",
+        "target": "Type 2 diabetes mellitus",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fp_triplets": [],
+    "final_fn_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "INDICATED_FOR",
+        "target": "Type 2 diabetes mellitus",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "INDICATED_FOR",
+        "target": "Type 2 diabetes mellitus",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "DECREASES",
+        "target": "HbA1c",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [
+      {
+        "source": "Metformin",
+        "relation": "INDICATED_FOR",
+        "target": "Type 2 diabetes mellitus",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "taxonomy_strict": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "Metformin",
+          "relation": "INDICATED_FOR",
+          "target": "Type 2 diabetes mellitus",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [
+      {
+        "expected": {
+          "source": "Metformin",
+          "relation": "INDICATED_FOR",
+          "target": "Type 2 diabetes mellitus",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      }
+    ],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_A_002_UA",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003477,
+    "input_tokens": 5673,
+    "output_tokens": 165,
+    "total_tokens": 5838,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3029,
+        "output_tokens": 106,
+        "total_tokens": 3135,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2644,
+        "output_tokens": 59,
+        "total_tokens": 2703,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Rosuvastatin",
+        "relation": "DECREASES",
+        "target": "LDL Cholesterol"
+      },
+      {
+        "source": "Rosuvastatin",
+        "relation": "TREATS",
+        "target": "Hypercholesterolemia"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Розувастатин",
+        "relation": "DECREASES",
+        "target": "Холестерин ЛПНЩ",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Розувастатин ефективно знижує рівень холестерину ЛПНЩ у пацієнтів з гіперхолестеринемією"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Розувастатин",
+        "relation": "DECREASES",
+        "target": "Холестерин ЛПНЩ",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Розувастатин ефективно знижує рівень холестерину ЛПНЩ у пацієнтів з гіперхолестеринемією",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form and faithfully represents the information in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 0.0,
+    "final_graph_recall": 0.0,
+    "final_graph_f1": 0.0,
+    "raw_relaxed_1_1_graph_precision": 0.0,
+    "raw_relaxed_1_1_graph_recall": 0.0,
+    "raw_relaxed_1_1_graph_f1": 0.0,
+    "final_relaxed_1_1_graph_precision": 0.0,
+    "final_relaxed_1_1_graph_recall": 0.0,
+    "final_relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_graph_precision": 0.0,
+    "relaxed_1_1_graph_recall": 0.0,
+    "relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 1,
+    "raw_fn": 2,
+    "final_tp": 0,
+    "final_fp": 1,
+    "final_fn": 2,
+    "raw_relaxed_tp": 0,
+    "raw_relaxed_fp": 1,
+    "raw_relaxed_fn": 2,
+    "final_relaxed_tp": 0,
+    "final_relaxed_fp": 1,
+    "final_relaxed_fn": 2,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Розувастатин",
+        "relation": "DECREASES",
+        "target": "Холестерин ЛПНЩ",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "Rosuvastatin",
+        "relation": "DECREASES",
+        "target": "LDL Cholesterol",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Rosuvastatin",
+        "relation": "TREATS",
+        "target": "Hypercholesterolemia",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [],
+    "final_fp_triplets": [
+      {
+        "source": "Розувастатин",
+        "relation": "DECREASES",
+        "target": "Холестерин ЛПНЩ",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fn_triplets": [
+      {
+        "source": "Rosuvastatin",
+        "relation": "DECREASES",
+        "target": "LDL Cholesterol",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Rosuvastatin",
+        "relation": "TREATS",
+        "target": "Hypercholesterolemia",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [],
+    "raw_relaxed_fp_triplets": [
+      {
+        "source": "Розувастатин",
+        "relation": "DECREASES",
+        "target": "Холестерин ЛПНЩ",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fn_triplets": [
+      {
+        "source": "Rosuvastatin",
+        "relation": "DECREASES",
+        "target": "LDL Cholesterol",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Rosuvastatin",
+        "relation": "TREATS",
+        "target": "Hypercholesterolemia",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_tp_triplets": [],
+    "final_relaxed_fp_triplets": [
+      {
+        "source": "Розувастатин",
+        "relation": "DECREASES",
+        "target": "Холестерин ЛПНЩ",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fn_triplets": [
+      {
+        "source": "Rosuvastatin",
+        "relation": "DECREASES",
+        "target": "LDL Cholesterol",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Rosuvastatin",
+        "relation": "TREATS",
+        "target": "Hypercholesterolemia",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "taxonomy_strict": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "Rosuvastatin",
+          "relation": "DECREASES",
+          "target": "LDL Cholesterol",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Розувастатин",
+          "relation": "DECREASES",
+          "target": "Холестерин ЛПНЩ",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Rosuvastatin",
+          "relation": "TREATS",
+          "target": "Hypercholesterolemia",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [
+      {
+        "expected": {
+          "source": "Rosuvastatin",
+          "relation": "DECREASES",
+          "target": "LDL Cholesterol",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Розувастатин",
+          "relation": "DECREASES",
+          "target": "Холестерин ЛПНЩ",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Rosuvastatin",
+          "relation": "TREATS",
+          "target": "Hypercholesterolemia",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      }
+    ],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_B_001_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003453,
+    "input_tokens": 5647,
+    "output_tokens": 153,
+    "total_tokens": 5800,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3015,
+        "output_tokens": 94,
+        "total_tokens": 3109,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2632,
+        "output_tokens": 59,
+        "total_tokens": 2691,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2 infection",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "TRIAL",
+        "original_quote": "Ivermectin provides no clinical benefit in treating SARS-CoV-2 infection"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "TRIAL",
+        "original_quote": "Ivermectin provides no clinical benefit in treating SARS-CoV-2 infection",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form and faithfully represents the information in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 1.0,
+    "final_graph_recall": 1.0,
+    "final_graph_f1": 1.0,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 1.0,
+    "raw_relaxed_1_1_graph_f1": 1.0,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 1.0,
+    "final_relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 1.0,
+    "relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 1,
+    "raw_fn": 1,
+    "final_tp": 1,
+    "final_fp": 0,
+    "final_fn": 0,
+    "raw_relaxed_tp": 1,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 0,
+    "final_relaxed_tp": 1,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 0,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2 infection",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fp_triplets": [],
+    "final_fn_triplets": [],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2 infection",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Ivermectin",
+        "relation": "DOES_NOT_TREAT",
+        "target": "SARS-CoV-2",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [],
+    "taxonomy_strict": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [],
+    "taxonomy_pairs_relaxed_1_1": [],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_B_002_UA",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003452,
+    "input_tokens": 5651,
+    "output_tokens": 149,
+    "total_tokens": 5800,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3023,
+        "output_tokens": 90,
+        "total_tokens": 3113,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2628,
+        "output_tokens": 59,
+        "total_tokens": 2687,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Antibiotics",
+        "relation": "DOES_NOT_TREAT",
+        "target": "Influenza"
+      },
+      {
+        "source": "Antibiotics",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "Uncomplicated Viral Infections"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Антибіотики",
+        "relation": "DOES_NOT_TREAT",
+        "target": "віруси грипу",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Антибіотики не впливають на віруси грипу"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Антибіотики",
+        "relation": "DOES_NOT_TREAT",
+        "target": "віруси грипу",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Антибіотики не впливають на віруси грипу",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form and faithfully represents the information in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 0.0,
+    "final_graph_recall": 0.0,
+    "final_graph_f1": 0.0,
+    "raw_relaxed_1_1_graph_precision": 0.0,
+    "raw_relaxed_1_1_graph_recall": 0.0,
+    "raw_relaxed_1_1_graph_f1": 0.0,
+    "final_relaxed_1_1_graph_precision": 0.0,
+    "final_relaxed_1_1_graph_recall": 0.0,
+    "final_relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_graph_precision": 0.0,
+    "relaxed_1_1_graph_recall": 0.0,
+    "relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 1,
+    "raw_fn": 2,
+    "final_tp": 0,
+    "final_fp": 1,
+    "final_fn": 2,
+    "raw_relaxed_tp": 0,
+    "raw_relaxed_fp": 1,
+    "raw_relaxed_fn": 2,
+    "final_relaxed_tp": 0,
+    "final_relaxed_fp": 1,
+    "final_relaxed_fn": 2,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Антибіотики",
+        "relation": "DOES_NOT_TREAT",
+        "target": "віруси грипу",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "Antibiotics",
+        "relation": "DOES_NOT_TREAT",
+        "target": "Influenza",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Antibiotics",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "Uncomplicated Viral Infections",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [],
+    "final_fp_triplets": [
+      {
+        "source": "Антибіотики",
+        "relation": "DOES_NOT_TREAT",
+        "target": "віруси грипу",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fn_triplets": [
+      {
+        "source": "Antibiotics",
+        "relation": "DOES_NOT_TREAT",
+        "target": "Influenza",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Antibiotics",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "Uncomplicated Viral Infections",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [],
+    "raw_relaxed_fp_triplets": [
+      {
+        "source": "Антибіотики",
+        "relation": "DOES_NOT_TREAT",
+        "target": "віруси грипу",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fn_triplets": [
+      {
+        "source": "Antibiotics",
+        "relation": "DOES_NOT_TREAT",
+        "target": "Influenza",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Antibiotics",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "Uncomplicated Viral Infections",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_tp_triplets": [],
+    "final_relaxed_fp_triplets": [
+      {
+        "source": "Антибіотики",
+        "relation": "DOES_NOT_TREAT",
+        "target": "віруси грипу",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fn_triplets": [
+      {
+        "source": "Antibiotics",
+        "relation": "DOES_NOT_TREAT",
+        "target": "Influenza",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Antibiotics",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "Uncomplicated Viral Infections",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "taxonomy_strict": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "Antibiotics",
+          "relation": "DOES_NOT_TREAT",
+          "target": "Influenza",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Антибіотики",
+          "relation": "DOES_NOT_TREAT",
+          "target": "віруси грипу",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Antibiotics",
+          "relation": "CONTRAINDICATED_WITH",
+          "target": "Uncomplicated Viral Infections",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [
+      {
+        "expected": {
+          "source": "Antibiotics",
+          "relation": "DOES_NOT_TREAT",
+          "target": "Influenza",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Антибіотики",
+          "relation": "DOES_NOT_TREAT",
+          "target": "віруси грипу",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Antibiotics",
+          "relation": "CONTRAINDICATED_WITH",
+          "target": "Uncomplicated Viral Infections",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      }
+    ],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_C_001_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003522,
+    "input_tokens": 5685,
+    "output_tokens": 213,
+    "total_tokens": 5898,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3032,
+        "output_tokens": 132,
+        "total_tokens": 3164,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2653,
+        "output_tokens": 81,
+        "total_tokens": 2734,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2",
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Dapagliflozin initiation is not recommended for patients with an eGFR less than 25 mL/min/1.73 m2"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2",
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Dapagliflozin initiation is not recommended for patients with an eGFR less than 25 mL/min/1.73 m2",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form, with a clear CONTRAINDICATED_WITH relation and a specific quantitative constraint (eGFR < 25 mL/min) that matches the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 1.0,
+    "raw_graph_recall": 1.0,
+    "raw_graph_f1": 1.0,
+    "final_graph_precision": 1.0,
+    "final_graph_recall": 1.0,
+    "final_graph_f1": 1.0,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 1.0,
+    "raw_relaxed_1_1_graph_f1": 1.0,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 1.0,
+    "final_relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 1.0,
+    "relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 1,
+    "raw_fp": 0,
+    "raw_fn": 0,
+    "final_tp": 1,
+    "final_fp": 0,
+    "final_fn": 0,
+    "raw_relaxed_tp": 1,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 0,
+    "final_relaxed_tp": 1,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 0,
+    "raw_tp_triplets": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2"
+      }
+    ],
+    "raw_fp_triplets": [],
+    "raw_fn_triplets": [],
+    "final_tp_triplets": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2"
+      }
+    ],
+    "final_fp_triplets": [],
+    "final_fn_triplets": [],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2"
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Dapagliflozin",
+        "relation": "CONTRAINDICATED_WITH",
+        "target": "eGFR < 25 mL/min",
+        "context": "initiation",
+        "quantitative_value": "eGFR < 25 mL/min/1.73 m2"
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [],
+    "taxonomy_strict": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [],
+    "taxonomy_pairs_relaxed_1_1": [],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_C_002_UA",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003584,
+    "input_tokens": 5735,
+    "output_tokens": 254,
+    "total_tokens": 5989,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3041,
+        "output_tokens": 160,
+        "total_tokens": 3201,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2694,
+        "output_tokens": 94,
+        "total_tokens": 2788,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Levofloxacin",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "Creatinine Clearance < 50 ml/min",
+        "context": "initial: 500mg, maintenance: 250mg q48h"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Левофлоксацин",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "кліренс креатиніну нижче 50 мл/хв",
+        "context": "",
+        "quantitative_value": "кліренс креатиніну нижче 50 мл/хв",
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "При зниженні кліренсу креатиніну нижче 50 мл/хв дозу Левофлоксацину слід скоригувати: початкова доза 500 мг, далі 250 мг кожні 48 годин"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Левофлоксацин",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "кліренс креатиніну нижче 50 мл/хв",
+        "context": "",
+        "quantitative_value": "кліренс креатиніну нижче 50 мл/хв",
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "При зниженні кліренсу креатиніну нижче 50 мл/хв дозу Левофлоксацину слід скоригувати: початкова доза 500 мг, далі 250 мг кожні 48 годин",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in a canonical form, with a clear relation of REQUIRES_DOSE_ADJUSTMENT and a specific condition of кліренс креатиніну нижче 50 мл/хв, which directly matches the quote's content."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 0.0,
+    "final_graph_recall": 0.0,
+    "final_graph_f1": 0.0,
+    "raw_relaxed_1_1_graph_precision": 0.0,
+    "raw_relaxed_1_1_graph_recall": 0.0,
+    "raw_relaxed_1_1_graph_f1": 0.0,
+    "final_relaxed_1_1_graph_precision": 0.0,
+    "final_relaxed_1_1_graph_recall": 0.0,
+    "final_relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_graph_precision": 0.0,
+    "relaxed_1_1_graph_recall": 0.0,
+    "relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 1,
+    "raw_fn": 1,
+    "final_tp": 0,
+    "final_fp": 1,
+    "final_fn": 1,
+    "raw_relaxed_tp": 0,
+    "raw_relaxed_fp": 1,
+    "raw_relaxed_fn": 1,
+    "final_relaxed_tp": 0,
+    "final_relaxed_fp": 1,
+    "final_relaxed_fn": 1,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Левофлоксацин",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "кліренс креатиніну нижче 50 мл/хв",
+        "context": "",
+        "quantitative_value": "кліренс креатиніну нижче 50 мл/хв"
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "Levofloxacin",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "Creatinine Clearance < 50 ml/min",
+        "context": "initial: 500mg, maintenance: 250mg q48h",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [],
+    "final_fp_triplets": [
+      {
+        "source": "Левофлоксацин",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "кліренс креатиніну нижче 50 мл/хв",
+        "context": "",
+        "quantitative_value": "кліренс креатиніну нижче 50 мл/хв"
+      }
+    ],
+    "final_fn_triplets": [
+      {
+        "source": "Levofloxacin",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "Creatinine Clearance < 50 ml/min",
+        "context": "initial: 500mg, maintenance: 250mg q48h",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [],
+    "raw_relaxed_fp_triplets": [
+      {
+        "source": "Левофлоксацин",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "кліренс креатиніну нижче 50 мл/хв",
+        "context": "",
+        "quantitative_value": "кліренс креатиніну нижче 50 мл/хв"
+      }
+    ],
+    "raw_relaxed_fn_triplets": [
+      {
+        "source": "Levofloxacin",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "Creatinine Clearance < 50 ml/min",
+        "context": "initial: 500mg, maintenance: 250mg q48h",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_tp_triplets": [],
+    "final_relaxed_fp_triplets": [
+      {
+        "source": "Левофлоксацин",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "кліренс креатиніну нижче 50 мл/хв",
+        "context": "",
+        "quantitative_value": "кліренс креатиніну нижче 50 мл/хв"
+      }
+    ],
+    "final_relaxed_fn_triplets": [
+      {
+        "source": "Levofloxacin",
+        "relation": "REQUIRES_DOSE_ADJUSTMENT",
+        "target": "Creatinine Clearance < 50 ml/min",
+        "context": "initial: 500mg, maintenance: 250mg q48h",
+        "quantitative_value": null
+      }
+    ],
+    "taxonomy_strict": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "Levofloxacin",
+          "relation": "REQUIRES_DOSE_ADJUSTMENT",
+          "target": "Creatinine Clearance < 50 ml/min",
+          "context": "initial: 500mg, maintenance: 250mg q48h",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Левофлоксацин",
+          "relation": "REQUIRES_DOSE_ADJUSTMENT",
+          "target": "кліренс креатиніну нижче 50 мл/хв",
+          "context": "",
+          "quantitative_value": "кліренс креатиніну нижче 50 мл/хв"
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [
+      {
+        "expected": {
+          "source": "Levofloxacin",
+          "relation": "REQUIRES_DOSE_ADJUSTMENT",
+          "target": "Creatinine Clearance < 50 ml/min",
+          "context": "initial: 500mg, maintenance: 250mg q48h",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Левофлоксацин",
+          "relation": "REQUIRES_DOSE_ADJUSTMENT",
+          "target": "кліренс креатиніну нижче 50 мл/хв",
+          "context": "",
+          "quantitative_value": "кліренс креатиніну нижче 50 мл/хв"
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      }
+    ],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_D_001_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.007044,
+    "input_tokens": 11051,
+    "output_tokens": 663,
+    "total_tokens": 11714,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3039,
+        "output_tokens": 264,
+        "total_tokens": 3303,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 8012,
+        "output_tokens": 399,
+        "total_tokens": 8411,
+        "llm_calls": 3
+      }
+    },
+    "llm_calls": 4,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Concomitant use with strong CYP3A4 inhibitors, such as Ketoconazole"
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "significantly increases plasma concentrations of HMG-CoA reductase activity"
+      },
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Simvastatin is extensively metabolized by the CYP3A4 isoenzyme"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Concomitant use with strong CYP3A4 inhibitors, such as Ketoconazole",
+        "confidence_score": 0.85,
+        "reason": "The triplet is already in canonical form and is directly supported by the quote."
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "significantly increases plasma concentrations of HMG-CoA reductase activity",
+        "confidence_score": 0.8,
+        "reason": "The original triplet is non-canonical because the quote does not explicitly mention Simvastatin, but it does mention HMG-CoA reductase activity, which is related to Simvastatin. The correct relation and target are preserved in the rewritten triplet. Additionally, a new triplet is added to the add_triplets list based on the multi-hop inference pattern."
+      },
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Simvastatin is extensively metabolized by the CYP3A4 isoenzyme",
+        "confidence_score": 0.95,
+        "reason": "The triplet is already in canonical form and the relation METABOLIZED_BY is explicitly stated in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 1.0,
+    "raw_graph_recall": 1.0,
+    "raw_graph_f1": 1.0,
+    "final_graph_precision": 1.0,
+    "final_graph_recall": 1.0,
+    "final_graph_f1": 1.0,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 1.0,
+    "raw_relaxed_1_1_graph_f1": 1.0,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 1.0,
+    "final_relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 1.0,
+    "relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 3,
+    "raw_fp": 0,
+    "raw_fn": 0,
+    "final_tp": 3,
+    "final_fp": 0,
+    "final_fn": 0,
+    "raw_relaxed_tp": 3,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 0,
+    "final_relaxed_tp": 3,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 0,
+    "raw_tp_triplets": [
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null
+      },
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fp_triplets": [],
+    "raw_fn_triplets": [],
+    "final_tp_triplets": [
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null
+      },
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fp_triplets": [],
+    "final_fn_triplets": [],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null
+      },
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Ketoconazole",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Ketoconazole",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null
+      },
+      {
+        "source": "Simvastatin",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [],
+    "taxonomy_strict": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [],
+    "taxonomy_pairs_relaxed_1_1": [],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_D_002_UA",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.006954,
+    "input_tokens": 11062,
+    "output_tokens": 541,
+    "total_tokens": 11603,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3044,
+        "output_tokens": 266,
+        "total_tokens": 3310,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 8018,
+        "output_tokens": 275,
+        "total_tokens": 8293,
+        "llm_calls": 3
+      }
+    },
+    "llm_calls": 4,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Clarithromycin",
+        "relation": "INHIBITS",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Colchicine",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4"
+      },
+      {
+        "source": "Clarithromycin",
+        "relation": "INCREASES",
+        "target": "Colchicine Blood Level"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Кларитроміцин",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Кларитроміцин є потужним інгібітором CYP3A4"
+      },
+      {
+        "source": "Колхіцин",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "колхіцин метаболізується цим ферментом"
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "колхіцин Plasma Concentration",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "це може призвести до небезпечного підвищення рівня колхіцину в крові"
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Кларитроміцин",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Кларитроміцин є потужним інгібітором CYP3A4",
+        "confidence_score": 0.95,
+        "reason": "Triplet is already canonical and faithful to the quote, with a clear mechanism classification. Additional triplet is added based on multi-hop inference pattern."
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "Колхіцин Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Кларитроміцин є потужним інгібітором CYP3A4",
+        "added_by_critic": true,
+        "confidence_score": 0.95,
+        "reason": "Added via multi-hop reasoning: Triplet is already canonical and faithful to the quote, with a clear mechanism classification. Additional triplet is added based on multi-hop inference pattern."
+      },
+      {
+        "source": "Колхіцин",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "колхіцин метаболізується цим ферментом",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form and the relation METABOLIZED_BY is explicitly stated in the quote."
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "колхіцин Plasma Concentration",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "це може призвести до небезпечного підвищення рівня колхіцину в крові",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already canonical and faithful to the quote, which mentions the increase in колхіцин level in blood due to Кларитроміцин."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 0.0,
+    "final_graph_recall": 0.0,
+    "final_graph_f1": 0.0,
+    "raw_relaxed_1_1_graph_precision": 0.0,
+    "raw_relaxed_1_1_graph_recall": 0.0,
+    "raw_relaxed_1_1_graph_f1": 0.0,
+    "final_relaxed_1_1_graph_precision": 0.0,
+    "final_relaxed_1_1_graph_recall": 0.0,
+    "final_relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_graph_precision": 0.0,
+    "relaxed_1_1_graph_recall": 0.0,
+    "relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 3,
+    "raw_fn": 3,
+    "final_tp": 0,
+    "final_fp": 4,
+    "final_fn": 3,
+    "raw_relaxed_tp": 0,
+    "raw_relaxed_fp": 3,
+    "raw_relaxed_fn": 3,
+    "final_relaxed_tp": 0,
+    "final_relaxed_fp": 4,
+    "final_relaxed_fn": 3,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Кларитроміцин",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Колхіцин",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "колхіцин Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "Clarithromycin",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Colchicine",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Clarithromycin",
+        "relation": "INCREASES",
+        "target": "Colchicine Blood Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [],
+    "final_fp_triplets": [
+      {
+        "source": "Кларитроміцин",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "Колхіцин Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null
+      },
+      {
+        "source": "Колхіцин",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "колхіцин Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fn_triplets": [
+      {
+        "source": "Clarithromycin",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Colchicine",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Clarithromycin",
+        "relation": "INCREASES",
+        "target": "Colchicine Blood Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [],
+    "raw_relaxed_fp_triplets": [
+      {
+        "source": "Кларитроміцин",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Колхіцин",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "колхіцин Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fn_triplets": [
+      {
+        "source": "Clarithromycin",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Colchicine",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Clarithromycin",
+        "relation": "INCREASES",
+        "target": "Colchicine Blood Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_tp_triplets": [],
+    "final_relaxed_fp_triplets": [
+      {
+        "source": "Кларитроміцин",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "Колхіцин Plasma Concentration",
+        "context": "via CYP3A4 inhibition",
+        "quantitative_value": null
+      },
+      {
+        "source": "Колхіцин",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Кларитроміцин",
+        "relation": "INCREASES",
+        "target": "колхіцин Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fn_triplets": [
+      {
+        "source": "Clarithromycin",
+        "relation": "INHIBITS",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Colchicine",
+        "relation": "METABOLIZED_BY",
+        "target": "CYP3A4",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Clarithromycin",
+        "relation": "INCREASES",
+        "target": "Colchicine Blood Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "taxonomy_strict": {
+      "entity_error": 3,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 3,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "Clarithromycin",
+          "relation": "INHIBITS",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Кларитроміцин",
+          "relation": "INHIBITS",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Colchicine",
+          "relation": "METABOLIZED_BY",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Колхіцин",
+          "relation": "METABOLIZED_BY",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Clarithromycin",
+          "relation": "INCREASES",
+          "target": "Colchicine Blood Level",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Кларитроміцин",
+          "relation": "INCREASES",
+          "target": "Колхіцин Plasma Concentration",
+          "context": "via CYP3A4 inhibition",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": null,
+        "predicted": {
+          "source": "Кларитроміцин",
+          "relation": "INCREASES",
+          "target": "колхіцин Plasma Concentration",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "other_error",
+        "event": "SPURIOUS_FACT",
+        "notes": "no close expected candidate"
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [
+      {
+        "expected": {
+          "source": "Clarithromycin",
+          "relation": "INHIBITS",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Кларитроміцин",
+          "relation": "INHIBITS",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Colchicine",
+          "relation": "METABOLIZED_BY",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Колхіцин",
+          "relation": "METABOLIZED_BY",
+          "target": "CYP3A4",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": {
+          "source": "Clarithromycin",
+          "relation": "INCREASES",
+          "target": "Colchicine Blood Level",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Кларитроміцин",
+          "relation": "INCREASES",
+          "target": "Колхіцин Plasma Concentration",
+          "context": "via CYP3A4 inhibition",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      },
+      {
+        "expected": null,
+        "predicted": {
+          "source": "Кларитроміцин",
+          "relation": "INCREASES",
+          "target": "колхіцин Plasma Concentration",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "other_error",
+        "event": "SPURIOUS_FACT",
+        "notes": "no close expected candidate"
+      }
+    ],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_E_001_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003436,
+    "input_tokens": 5626,
+    "output_tokens": 148,
+    "total_tokens": 5774,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3004,
+        "output_tokens": 90,
+        "total_tokens": 3094,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2622,
+        "output_tokens": 58,
+        "total_tokens": 2680,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "Dry Cough",
+        "frequency": "COMMON",
+        "intensity": "UNKNOWN",
+        "context": "first weeks of therapy"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "dry cough",
+        "context": "first weeks of therapy",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "COMMON",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Lisinopril commonly causes a dry cough, especially during the first weeks of therapy."
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "dry cough",
+        "context": "first weeks of therapy",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "COMMON",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Lisinopril commonly causes a dry cough, especially during the first weeks of therapy.",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form with a faithful representation of the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 1.0,
+    "raw_graph_recall": 1.0,
+    "raw_graph_f1": 1.0,
+    "final_graph_precision": 1.0,
+    "final_graph_recall": 1.0,
+    "final_graph_f1": 1.0,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 1.0,
+    "raw_relaxed_1_1_graph_f1": 1.0,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 1.0,
+    "final_relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 1.0,
+    "relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 1,
+    "raw_fp": 0,
+    "raw_fn": 0,
+    "final_tp": 1,
+    "final_fp": 0,
+    "final_fn": 0,
+    "raw_relaxed_tp": 1,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 0,
+    "final_relaxed_tp": 1,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 0,
+    "raw_tp_triplets": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "dry cough",
+        "context": "first weeks of therapy",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fp_triplets": [],
+    "raw_fn_triplets": [],
+    "final_tp_triplets": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "dry cough",
+        "context": "first weeks of therapy",
+        "quantitative_value": null
+      }
+    ],
+    "final_fp_triplets": [],
+    "final_fn_triplets": [],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "dry cough",
+        "context": "first weeks of therapy",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Lisinopril",
+        "relation": "HAS_SIDE_EFFECT",
+        "target": "dry cough",
+        "context": "first weeks of therapy",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [],
+    "taxonomy_strict": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [],
+    "taxonomy_pairs_relaxed_1_1": [],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_E_002_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.003423,
+    "input_tokens": 5613,
+    "output_tokens": 141,
+    "total_tokens": 5754,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3001,
+        "output_tokens": 82,
+        "total_tokens": 3083,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2612,
+        "output_tokens": 59,
+        "total_tokens": 2671,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "regular monitoring"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Warfarin therapy requires regular monitoring of INR to reduce bleeding risk."
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Warfarin therapy requires regular monitoring of INR to reduce bleeding risk.",
+        "confidence_score": 0.95,
+        "reason": "The triplet is already in canonical form and faithfully represents the information in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 1.0,
+    "raw_graph_recall": 1.0,
+    "raw_graph_f1": 1.0,
+    "final_graph_precision": 1.0,
+    "final_graph_recall": 1.0,
+    "final_graph_f1": 1.0,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 1.0,
+    "raw_relaxed_1_1_graph_f1": 1.0,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 1.0,
+    "final_relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 1.0,
+    "relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 1,
+    "raw_fp": 0,
+    "raw_fn": 0,
+    "final_tp": 1,
+    "final_fp": 0,
+    "final_fn": 0,
+    "raw_relaxed_tp": 1,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 0,
+    "final_relaxed_tp": 1,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 0,
+    "raw_tp_triplets": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fp_triplets": [],
+    "raw_fn_triplets": [],
+    "final_tp_triplets": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fp_triplets": [],
+    "final_fn_triplets": [],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Warfarin",
+        "relation": "REQUIRES_MONITORING",
+        "target": "INR",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [],
+    "taxonomy_strict": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [],
+    "taxonomy_pairs_relaxed_1_1": [],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_E_003_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.00343,
+    "input_tokens": 5619,
+    "output_tokens": 145,
+    "total_tokens": 5764,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 2999,
+        "output_tokens": 87,
+        "total_tokens": 3086,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2620,
+        "output_tokens": 58,
+        "total_tokens": 2678,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "NSAIDs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "Gastrointestinal Bleeding"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Nonsteroidal anti-inflammatory drugs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "gastrointestinal bleeding",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Nonsteroidal anti-inflammatory drugs increase the risk of gastrointestinal bleeding."
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Nonsteroidal anti-inflammatory drugs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "gastrointestinal bleeding",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Nonsteroidal anti-inflammatory drugs increase the risk of gastrointestinal bleeding.",
+        "confidence_score": 0.95,
+        "reason": "The triplet is already in canonical form with a faithful representation of the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 0.0,
+    "final_graph_recall": 0.0,
+    "final_graph_f1": 0.0,
+    "raw_relaxed_1_1_graph_precision": 1.0,
+    "raw_relaxed_1_1_graph_recall": 1.0,
+    "raw_relaxed_1_1_graph_f1": 1.0,
+    "final_relaxed_1_1_graph_precision": 1.0,
+    "final_relaxed_1_1_graph_recall": 1.0,
+    "final_relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_graph_precision": 1.0,
+    "relaxed_1_1_graph_recall": 1.0,
+    "relaxed_1_1_graph_f1": 1.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 1,
+    "raw_fn": 1,
+    "final_tp": 0,
+    "final_fp": 1,
+    "final_fn": 1,
+    "raw_relaxed_tp": 1,
+    "raw_relaxed_fp": 0,
+    "raw_relaxed_fn": 0,
+    "final_relaxed_tp": 1,
+    "final_relaxed_fp": 0,
+    "final_relaxed_fn": 0,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Nonsteroidal anti-inflammatory drugs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "gastrointestinal bleeding",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "NSAIDs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "Gastrointestinal Bleeding",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [],
+    "final_fp_triplets": [
+      {
+        "source": "Nonsteroidal anti-inflammatory drugs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "gastrointestinal bleeding",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fn_triplets": [
+      {
+        "source": "NSAIDs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "Gastrointestinal Bleeding",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [
+      {
+        "source": "Nonsteroidal anti-inflammatory drugs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "gastrointestinal bleeding",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fp_triplets": [],
+    "raw_relaxed_fn_triplets": [],
+    "final_relaxed_tp_triplets": [
+      {
+        "source": "Nonsteroidal anti-inflammatory drugs",
+        "relation": "INCREASES_RISK_OF",
+        "target": "gastrointestinal bleeding",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fp_triplets": [],
+    "final_relaxed_fn_triplets": [],
+    "taxonomy_strict": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 0,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 0
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "NSAIDs",
+          "relation": "INCREASES_RISK_OF",
+          "target": "Gastrointestinal Bleeding",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Nonsteroidal anti-inflammatory drugs",
+          "relation": "INCREASES_RISK_OF",
+          "target": "gastrointestinal bleeding",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  },
+  {
+    "case_id": "CASE_E_004_EN",
+    "provider": "groq:llama-3.3-70b-versatile",
+    "model_used": "groq:llama-3.3-70b-versatile",
+    "pricing_source": "litellm",
+    "cost_usd": 0.00344,
+    "input_tokens": 5629,
+    "output_tokens": 150,
+    "total_tokens": 5779,
+    "tokens_by_role": {
+      "extractor": {
+        "input_tokens": 3005,
+        "output_tokens": 91,
+        "total_tokens": 3096,
+        "llm_calls": 1
+      },
+      "critic": {
+        "input_tokens": 2624,
+        "output_tokens": 59,
+        "total_tokens": 2683,
+        "llm_calls": 1
+      }
+    },
+    "llm_calls": 2,
+    "tracked_models": "llama-3.3-70b-versatile",
+    "extractor_models": "llama-3.3-70b-versatile",
+    "critic_models": "llama-3.3-70b-versatile",
+    "expected_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "INTERACTS_WITH",
+        "target": "Grapefruit Juice"
+      },
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Level"
+      }
+    ],
+    "raw_extracted_graph": [
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Simvastatin interacts with grapefruit juice, which can increase simvastatin levels."
+      }
+    ],
+    "extracted_graph": [
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "",
+        "quantitative_value": null,
+        "intensity": "UNKNOWN",
+        "frequency": "UNKNOWN",
+        "evidence_level": "UNKNOWN",
+        "original_quote": "Simvastatin interacts with grapefruit juice, which can increase simvastatin levels.",
+        "confidence_score": 0.9,
+        "reason": "The triplet is already in canonical form and faithfully represents the information in the quote."
+      }
+    ],
+    "quarantine_graph": [],
+    "raw_graph_precision": 0.0,
+    "raw_graph_recall": 0.0,
+    "raw_graph_f1": 0.0,
+    "final_graph_precision": 0.0,
+    "final_graph_recall": 0.0,
+    "final_graph_f1": 0.0,
+    "raw_relaxed_1_1_graph_precision": 0.0,
+    "raw_relaxed_1_1_graph_recall": 0.0,
+    "raw_relaxed_1_1_graph_f1": 0.0,
+    "final_relaxed_1_1_graph_precision": 0.0,
+    "final_relaxed_1_1_graph_recall": 0.0,
+    "final_relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_graph_precision": 0.0,
+    "relaxed_1_1_graph_recall": 0.0,
+    "relaxed_1_1_graph_f1": 0.0,
+    "relaxed_1_1_match_mode": "relaxed_1_1",
+    "match_mode": "strict",
+    "raw_tp": 0,
+    "raw_fp": 1,
+    "raw_fn": 2,
+    "final_tp": 0,
+    "final_fp": 1,
+    "final_fn": 2,
+    "raw_relaxed_tp": 0,
+    "raw_relaxed_fp": 1,
+    "raw_relaxed_fn": 2,
+    "final_relaxed_tp": 0,
+    "final_relaxed_fp": 1,
+    "final_relaxed_fn": 2,
+    "raw_tp_triplets": [],
+    "raw_fp_triplets": [
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_fn_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "INTERACTS_WITH",
+        "target": "Grapefruit Juice",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_tp_triplets": [],
+    "final_fp_triplets": [
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_fn_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "INTERACTS_WITH",
+        "target": "Grapefruit Juice",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_tp_triplets": [],
+    "raw_relaxed_fp_triplets": [
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "raw_relaxed_fn_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "INTERACTS_WITH",
+        "target": "Grapefruit Juice",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_tp_triplets": [],
+    "final_relaxed_fp_triplets": [
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Plasma Concentration",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "final_relaxed_fn_triplets": [
+      {
+        "source": "Simvastatin",
+        "relation": "INTERACTS_WITH",
+        "target": "Grapefruit Juice",
+        "context": "",
+        "quantitative_value": null
+      },
+      {
+        "source": "Grapefruit Juice",
+        "relation": "INCREASES",
+        "target": "Simvastatin Level",
+        "context": "",
+        "quantitative_value": null
+      }
+    ],
+    "taxonomy_strict": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_relaxed_1_1": {
+      "entity_error": 1,
+      "relation_error": 0,
+      "numeric_error": 0,
+      "other_error": 1
+    },
+    "taxonomy_pairs_strict": [
+      {
+        "expected": {
+          "source": "Simvastatin",
+          "relation": "INTERACTS_WITH",
+          "target": "Grapefruit Juice",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      },
+      {
+        "expected": {
+          "source": "Grapefruit Juice",
+          "relation": "INCREASES",
+          "target": "Simvastatin Level",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Grapefruit Juice",
+          "relation": "INCREASES",
+          "target": "Simvastatin Plasma Concentration",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      }
+    ],
+    "taxonomy_pairs_relaxed_1_1": [
+      {
+        "expected": {
+          "source": "Simvastatin",
+          "relation": "INTERACTS_WITH",
+          "target": "Grapefruit Juice",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": null,
+        "error_type": "other_error",
+        "event": "MISSING_FACT",
+        "notes": "no close predicted candidate"
+      },
+      {
+        "expected": {
+          "source": "Grapefruit Juice",
+          "relation": "INCREASES",
+          "target": "Simvastatin Level",
+          "context": "",
+          "quantitative_value": null
+        },
+        "predicted": {
+          "source": "Grapefruit Juice",
+          "relation": "INCREASES",
+          "target": "Simvastatin Plasma Concentration",
+          "context": "",
+          "quantitative_value": null
+        },
+        "error_type": "entity_error",
+        "event": "MISMATCH_PAIR",
+        "notes": null
+      }
+    ],
+    "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+    "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+    "critic_model": "groq:llama-3.3-70b-versatile",
+    "critic_threshold": "0.1",
+    "graph_config_sha256": "c2cac0e57ffd38813a98e123afffcc9fd107ff04c6d655b4dd56aa1055fe470c"
+  }
+]

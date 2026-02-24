@@ -1,0 +1,27 @@
+{
+  "dataset_path": "D:\\python_project\\PharmaRec\\data\\8_extraction_dataset.json",
+  "dataset_sha256": "bb43a1958b4ef62ca708bb373d68913e4751b886f6b6eaaaa4f4680277abfc1d",
+  "evaluator_version": "fa738fad3e82608b875b1b39b4506c2540e4d458",
+  "match_mode": "strict",
+  "relaxed_match_mode": "relaxed_1_1",
+  "critic_model": "openai:gpt-5-mini-2025-08-07",
+  "critic_threshold": "0.1",
+  "graph_config_sha256": "aef5d1674a97f5ba1b520772ed470a82c57d59f3e74ba694a1c590f08431c000",
+  "providers": [
+    "openai:gpt-5-mini-2025-08-07"
+  ],
+  "tracked_models": [
+    "gpt-5-mini-2025-08-07"
+  ],
+  "extractor_models": [
+    "gpt-5-mini-2025-08-07"
+  ],
+  "critic_models": [
+    "gpt-5-mini-2025-08-07"
+  ],
+  "use_semantic_env": "false",
+  "use_deepeval_env": "false",
+  "semantic_threshold_env": "0.70",
+  "results_csv": "D:\\python_project\\PharmaRec\\results\\agentic_results.csv",
+  "results_graph_json": "D:\\python_project\\PharmaRec\\results\\agentic_graph.json"
+}
